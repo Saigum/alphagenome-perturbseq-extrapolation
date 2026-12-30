@@ -2,6 +2,8 @@
 
 Open [biological_data_types.ipynb](biological_data_types.ipynb) to compare real K562 total RNA-seq coverage, ATAC-seq accessibility, and CAGE 5′ end signal around the human **GAPDH** gene (GRCh38, chr12:6,533,500–6,539,300). The notebook includes executed tables and plots, assay explanations, interpretation questions, and links to the ENCODE records.
 
+![K562 RNA-seq coverage, ATAC-seq accessibility, and CAGE 5′ end signal around GAPDH](gapdh_three_assays.png)
+
 ## Run the notebook
 
 ```bash
@@ -25,6 +27,8 @@ The source experiments are [RNA-seq ENCSR000AEL](https://www.encodeproject.org/e
 
 `download_data.py` downloads the exact files listed in `FILES`, verifies MD5 checksums, and extracts `REGION`. It needs `requests` and `pyBigWig` in addition to the notebook packages. `compare_coverage_quant.py` computes the exon-sum comparison from the downloaded GTF, RNA BigWigs, and ENCODE gene quantification file. Edit `REGION` to inspect another locus, rerun the download script, and update the notebook's GAPDH-specific labels and annotation before interpreting the new region.
 
+![Coverage-derived exon sums versus ENCODE gene quantification for chromosome 12 protein-coding genes](coverage_vs_gene_quant.png)
+
 `make_notebook.py` is the notebook source generator. Running it overwrites the executed notebook, so rerun the notebook afterward to restore the saved outputs.
 
 ## Replogle K562 perturbation dataset
@@ -32,3 +36,9 @@ The source experiments are [RNA-seq ENCSR000AEL](https://www.encodeproject.org/e
 The authors' K562 genome-scale **Perturb-seq pseudobulk** expression matrices are in [`data/replogle_k562/`](data/replogle_k562/README.md). The raw and gemgroup Z-normalized `.h5ad` files each contain 11,258 perturbation groups × 8,248 genes. These profiles aggregate single-cell measurements by perturbation; they are not separate bulk RNA-seq libraries. `download_replogle_k562.py` downloads both from the authors' Figshare deposit and verifies their MD5 checksums.
 
 `clean_replogle_k562.py` produces documented analysis-ready copies using the paper's 25-cell threshold and removes genes with nonfinite normalized values. The [dataset README](data/replogle_k562/README.md) explains the authors' preprocessing, the cleanup, and every output file.
+
+## AlphaGenome local-expression comparison
+
+[`alphagenome_eval/`](alphagenome_eval/README.md) compares AlphaGenome's predicted K562 expression changes for one-base coding deletions with observed Replogle K562 CRISPRi changes. Results are in [`runs/alphagenome/results.md`](runs/alphagenome/results.md).
+
+![Observed CRISPRi log2 fold change versus predicted deletion log2 fold change, for target genes and other local genes](runs/alphagenome/effect_scatter.png)
