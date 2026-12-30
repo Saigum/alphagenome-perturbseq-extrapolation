@@ -1,0 +1,50 @@
+mithril.api-key
+*.api-key
+runs/alphagenome/*.tsv
+runs/alphagenome/*.jsonl
+__pycache__/
+.venv/
+.bootstrap/
+
+# --- Secrets / cloud identifiers (never commit) ---
+proj_id.txt
+*.key
+*.pem
+.env
+.env.*
+
+# --- Raw data and third-party papers ---
+data/
+papers/
+
+# --- Python / Jupyter caches ---
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Large data files ---
+*.h5ad
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.parquet
+*.loom
+*.bam
+*.bai
+*.bigwig
+*.bw
+*.fa
+*.fasta
+*.fa.gz
+*.gtf
+*.gtf.gz
+*.gz
+*.zip
+*.tar
+
+# --- Run outputs: keep results.md, metrics/summary JSON and PNGs; drop large or infra files ---
+runs/**/*.tsv
+runs/**/jobs.jsonl
+runs/**/*.log
+runs/**/mithril_run.json

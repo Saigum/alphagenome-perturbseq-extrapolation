@@ -1,0 +1,52 @@
+{
+  "comparison": "Exploratory coding deletion prediction versus CRISPRi perturbation pseudobulk; not a knockout accuracy estimate",
+  "model": "google/alphagenome-fold-0",
+  "cell_line": "K562",
+  "predicted_track": "EFO:0002067 polyA plus RNA-seq",
+  "observed_unit": "library-size-normalized pseudobulk UMI CPM",
+  "predicted_unit": "mean 1-bp AlphaGenome signal over union of exons",
+  "observed_pseudocount_cpm": 1.0,
+  "predicted_pseudocount_signal": 0.001,
+  "target": {
+    "n_gene_perturbation_pairs": 1813,
+    "n_perturbations": 1813,
+    "pearson": -0.052844738082678325,
+    "spearman": -0.04847691937852667,
+    "pearson_95pct_cluster_bootstrap_ci": [
+      -0.0939844701708154,
+      -0.01156857367154019
+    ],
+    "spearman_95pct_cluster_bootstrap_ci": [
+      -0.09225843674669076,
+      -0.007605915706838791
+    ],
+    "mean_absolute_error_log2fc": 2.2798887004842006,
+    "zero_effect_baseline_mae_log2fc": 2.290952678535845,
+    "direction_accuracy_observed_abs_log2fc_ge_0_25": 0.5570876999448428,
+    "n_observed_abs_log2fc_ge_0_25": 1813,
+    "n_predicted_abs_log2fc_ge_0_25": 38,
+    "median_abs_predicted_log2fc": 0.05067888493820657,
+    "median_abs_observed_log2fc": 2.2797472538906267
+  },
+  "non_target_local": {
+    "n_gene_perturbation_pairs": 13844,
+    "n_perturbations": 1737,
+    "pearson": -0.025153707918585462,
+    "spearman": 0.016479397757315082,
+    "pearson_95pct_cluster_bootstrap_ci": [
+      -0.05404810748818383,
+      0.0019669690804541818
+    ],
+    "spearman_95pct_cluster_bootstrap_ci": [
+      -9.736268459105066e-05,
+      0.032877750081141535
+    ],
+    "mean_absolute_error_log2fc": 0.2510184780884718,
+    "zero_effect_baseline_mae_log2fc": 0.25094849011642967,
+    "direction_accuracy_observed_abs_log2fc_ge_0_25": 0.5064852221985966,
+    "n_observed_abs_log2fc_ge_0_25": 4703,
+    "n_predicted_abs_log2fc_ge_0_25": 1,
+    "median_abs_predicted_log2fc": 0.004913016782370813,
+    "median_abs_observed_log2fc": 0.16725296172397042
+  }
+}

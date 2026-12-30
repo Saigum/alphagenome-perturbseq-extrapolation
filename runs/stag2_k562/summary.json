@@ -1,0 +1,55 @@
+{
+  "source": "GEO GSE131448",
+  "variant": "GRCh38 chrX:124063866 C>T; STAG2 c.1840C>T, p.R614*",
+  "model_edit": "stop SNV only; published clone also contains an unspecified silent PAM edit",
+  "normalization": "sample read counts / sample library size * 1e6 (CPM)",
+  "log2fc_pseudocount_cpm": 0.5,
+  "samples": {
+    "wt": [
+      "K562WT_Rep1",
+      "K562WT_Rep2",
+      "K562WT_Rep3"
+    ],
+    "heterozygous_1": [
+      "STAG2heterozygous1_Rep1",
+      "STAG2heterozygous1_Rep2",
+      "STAG2heterozygous1_Rep3"
+    ],
+    "heterozygous_2": [
+      "STAG2heterozygous2_Rep1",
+      "STAG2heterozygous2_Rep2",
+      "STAG2heterozygous2_Rep3"
+    ],
+    "null_A": [
+      "STAG2homozygous1_Rep1",
+      "STAG2homozygous1_Rep2",
+      "STAG2homozygous1_Rep3"
+    ],
+    "null_B": [
+      "STAG2homozygous2_Rep1",
+      "STAG2homozygous2_Rep2",
+      "STAG2homozygous2_Rep3"
+    ]
+  },
+  "n_genes": 63677,
+  "n_genes_expressed_wt_cpm_ge_1": 13411,
+  "variant_window_grch38_0based_halfopen": [
+    "chrX",
+    123539577,
+    124588153
+  ],
+  "n_measured_genes_entirely_in_window": 21,
+  "n_wt_expressed_genes_entirely_in_window": 3,
+  "stag2_mean_cpm": {
+    "wt": 319.42,
+    "heterozygous_1": 148.273,
+    "heterozygous_2": 167.72,
+    "null_A": 49.464,
+    "null_B": 45.646
+  },
+  "stag2_null_log2fc": {
+    "null_A": -2.679,
+    "null_B": -2.793
+  },
+  "null_A_vs_null_B_pearson_expressed": 0.874
+}
